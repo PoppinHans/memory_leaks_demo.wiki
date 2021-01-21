@@ -11,3 +11,4 @@ Take a look at the code snippet,
   v->swap(tmp);
 ```
 the obvious is that when pointer `v`'s pointed vector got reset but its pointed memory address not release. So we get a memory leak,
+
