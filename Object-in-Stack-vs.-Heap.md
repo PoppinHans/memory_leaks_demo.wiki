@@ -10,5 +10,12 @@ Take a look at the code snippet,
   std::vector<int> tmp;
   v->swap(tmp);
 ```
-the obvious is that when pointer `v`'s pointed vector got reset but its pointed memory address not release. So we get a memory leak,
+the obvious is that pointer `v`'s pointed vector got reset but its pointed memory address not released. So we get a memory leak,
 [[images/leak0.png]]
+if we delete the allocated memory, 
+```
+  delete v;
+  v = nullptr;
+```
+[[images/no_leak0.png]]
+now there is no leak.
