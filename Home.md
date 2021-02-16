@@ -1,6 +1,6 @@
 Memory Leaks in C++, best practices to avoid them
 
-Refer to Google C++ Style Guide (https://google.github.io/styleguide/cppguide.html) for coding style questions. Valgrind (https://valgrind.org/docs/manual/manual.html) is recommended should there be existing memory leaks.
+Refer to [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for coding style questions. [Valgrind](https://valgrind.org/docs/manual/manual.html) is recommended should there be existing memory leaks.
 
 This guide walks you through a couple of practices to avoid memory leaks in the first place.
 
